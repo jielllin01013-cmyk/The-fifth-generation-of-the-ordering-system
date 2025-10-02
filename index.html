@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>櫃檯點餐系統</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>櫃檯點餐系統</h1>
+
+  <div class="menu">
+    <h2>主菜 (20$)</h2>
+    <button onclick="addItem('花椰菜',20)">花椰菜</button>
+    <button onclick="addItem('玉米',20)">玉米</button>
+    <button onclick="addItem('苦瓜',20)">苦瓜</button>
+    <button onclick="addItem('小白菜',20)">小白菜</button>
+    <button onclick="addItem('番茄',20)">番茄</button>
+
+    <h2>副餐 (15$)</h2>
+    <button onclick="addItem('雞塊',15)">雞塊</button>
+    <button onclick="addItem('薯條',15)">薯條</button>
+    <button onclick="addItem('爆米花',15)">爆米花</button>
+
+    <h2>飲料</h2>
+    <button onclick="addItem('1個冰塊',0)">1個冰塊</button>
+    <button onclick="addItem('2個冰塊',0)">2個冰塊</button>
+
+    <h2>加購</h2>
+    <button onclick="addItem('三明治',25)">三明治</button>
+    <button onclick="addItem('餅乾',15)">餅乾</button>
+    <button onclick="addItem('礦泉水',20)">礦泉水</button>
+    <button onclick="addItem('雞蛋',10)">雞蛋</button>
+    <button onclick="addItem('魚罐頭',35)">魚罐頭</button>
+
+    <h2>水果</h2>
+    <button onclick="addItem('香蕉',15)">香蕉</button>
+    <button onclick="addItem('蘋果',20)">蘋果</button>
+    <button onclick="addItem('草莓',25)">草莓</button>
+    <button onclick="addItem('橘子',18)">橘子</button>
+    <button onclick="addItem('葡萄',30)">葡萄</button>
+    <button onclick="addItem('哈密瓜',40)">哈密瓜</button>
+
+    <h2>甜點</h2>
+    <button onclick="addItem('冰淇淋',30)">冰淇淋</button>
+  </div>
+
+  <h2>訂單明細</h2>
+  <ul id="order-list"></ul>
+  <h2>總金額：$<span id="total">0</span></h2>
+  <button onclick="sendTotal()">送出金額</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
